@@ -1,0 +1,17 @@
+Loss: ce
+Checkpoint: checkpoints\best_mlp_ce.pth
+Val samples: 36  X_val shape: (36, 30, 99)
+Overall accuracy: 0.833 (30/36)
+
+class        n  correct   recall  precision      F1
+pose         9        5    0.556      0.833   0.667
+turn         7        6    0.857      0.857   0.857
+walking     20       19    0.950      0.826   0.884
+
+Macro F1: 0.803
+
+Confusion matrix (rows = true, cols = predicted):
+              pose     turn  walking
+pose             5        0        4
+turn             1        6        0
+walking          0        1       19

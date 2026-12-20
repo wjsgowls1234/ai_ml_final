@@ -1,0 +1,15 @@
+Model: ce  (best_mlp_ce.pth)
+Test video: test_video.mp4
+평가 프레임: 373 (경계/미검출/앞뒤 15프레임 제외)
+Accuracy: 0.501  Macro F1: 0.474
+
+class         n  correct   recall  precision      F1
+pose         96       36    0.375      1.000   0.545
+turn         28       28    1.000      0.176   0.299
+walking     249      123    0.494      0.691   0.576
+
+Confusion matrix (rows = true, cols = predicted):
+                pose      turn   walking
+pose              36         5        55
+turn               0        28         0
+walking            0       126       123

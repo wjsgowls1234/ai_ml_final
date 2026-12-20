@@ -1,0 +1,8 @@
+# Python 3.10
+torch==2.14.1
+mediapipe==0.10.21
+opencv-python==4.11.0.86
+pandas==2.3.3
+numpy<2
+# 키포인트 3D 뷰어 scripts/view_keypoints.py 용 (선택)
+viser==1.1.1

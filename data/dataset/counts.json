@@ -1,0 +1,20 @@
+{
+  "pose": {
+    "train_clips": 7,
+    "train_seqs": 21,
+    "val_clips": 5,
+    "val_seqs": 9
+  },
+  "turn": {
+    "train_clips": 7,
+    "train_seqs": 9,
+    "val_clips": 5,
+    "val_seqs": 7
+  },
+  "walking": {
+    "train_clips": 7,
+    "train_seqs": 56,
+    "val_clips": 5,
+    "val_seqs": 20
+  }
+}

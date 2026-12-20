@@ -1,0 +1,17 @@
+Loss: focal
+Checkpoint: checkpoints\best_mlp_focal.pth
+Val samples: 36  X_val shape: (36, 30, 99)
+Overall accuracy: 0.861 (31/36)
+
+class        n  correct   recall  precision      F1
+pose         9        8    0.889      0.727   0.800
+turn         7        5    0.714      0.833   0.769
+walking     20       18    0.900      0.947   0.923
+
+Macro F1: 0.831
+
+Confusion matrix (rows = true, cols = predicted):
+              pose     turn  walking
+pose             8        0        1
+turn             2        5        0
+walking          1        1       18

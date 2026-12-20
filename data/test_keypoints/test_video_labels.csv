@@ -1,0 +1,7 @@
+start_frame,end_frame,label,note
+0,137,walking,walking_front (toward camera)
+138,149,ignore,boundary walk->pose
+150,245,pose,pose_hands_on_hips
+246,247,ignore,boundary pose->turn
+248,275,turn,turn
+276,415,walking,walking_back (away from camera)

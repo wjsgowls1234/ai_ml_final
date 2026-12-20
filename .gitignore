@@ -1,0 +1,10 @@
+# 영상은 올리지 않음 (원본 쇼, 학습 클립, 테스트 영상, 데모 영상)
+*.mp4
+*.mov
+raw_shows/
+data/raw_videos/
+data/test_videos/
+
+__pycache__/
+*.pyc
+results/unity/frames/

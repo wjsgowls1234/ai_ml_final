@@ -1,0 +1,15 @@
+Model: wce_yn_cnn  (best_mlp_wce_yn_cnn.pth)
+Test video: test_video.mp4
+평가 프레임: 373 (경계/미검출/앞뒤 15프레임 제외)
+Accuracy: 0.716  Macro F1: 0.555
+
+class         n  correct   recall  precision      F1
+pose         96       28    0.292      1.000   0.452
+turn         28       22    0.786      0.190   0.306
+walking     249      217    0.871      0.948   0.908
+
+Confusion matrix (rows = true, cols = predicted):
+                pose      turn   walking
+pose              28        62         6
+turn               0        22         6
+walking            0        32       217

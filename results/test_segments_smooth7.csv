@@ -1,0 +1,29 @@
+﻿model,segment,true,frames,accuracy,most_predicted
+ce,pose_hands_on_hips,pose,96,0.375,walking
+ce,turn,turn,28,1.0,turn
+ce,walking_back (away from camera),walking,126,0.0,turn
+ce,walking_front (toward camera),walking,123,1.0,walking
+wce,pose_hands_on_hips,pose,96,0.865,pose
+wce,turn,turn,28,1.0,turn
+wce,walking_back (away from camera),walking,126,0.0,turn
+wce,walking_front (toward camera),walking,123,1.0,walking
+focal,pose_hands_on_hips,pose,96,0.865,pose
+focal,turn,turn,28,1.0,turn
+focal,walking_back (away from camera),walking,126,0.0,turn
+focal,walking_front (toward camera),walking,123,1.0,walking
+focal_alpha,pose_hands_on_hips,pose,96,0.833,pose
+focal_alpha,turn,turn,28,1.0,turn
+focal_alpha,walking_back (away from camera),walking,126,0.0,turn
+focal_alpha,walking_front (toward camera),walking,123,1.0,walking
+wce_do,pose_hands_on_hips,pose,96,0.844,pose
+wce_do,turn,turn,28,1.0,turn
+wce_do,walking_back (away from camera),walking,126,0.0,turn
+wce_do,walking_front (toward camera),walking,123,1.0,walking
+wce_yn,pose_hands_on_hips,pose,96,0.833,pose
+wce_yn,turn,turn,28,1.0,turn
+wce_yn,walking_back (away from camera),walking,126,0.452,pose
+wce_yn,walking_front (toward camera),walking,123,1.0,walking
+wce_yn_za,pose_hands_on_hips,pose,96,0.781,pose
+wce_yn_za,turn,turn,28,1.0,turn
+wce_yn_za,walking_back (away from camera),walking,126,0.5,walking
+wce_yn_za,walking_front (toward camera),walking,123,1.0,walking

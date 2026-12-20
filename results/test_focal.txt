@@ -1,0 +1,15 @@
+Model: focal  (best_mlp_focal.pth)
+Test video: test_video.mp4
+평가 프레임: 373 (경계/미검출/앞뒤 15프레임 제외)
+Accuracy: 0.630  Macro F1: 0.627
+
+class         n  correct   recall  precision      F1
+pose         96       84    0.875      1.000   0.933
+turn         28       28    1.000      0.179   0.304
+walking     249      123    0.494      0.925   0.644
+
+Confusion matrix (rows = true, cols = predicted):
+                pose      turn   walking
+pose              84         2        10
+turn               0        28         0
+walking            0       126       123
